@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Beautiful printable stickers for journaling, planning, and decoration. Download free samples or purchase premium packs.">
+<title>Cute Printable Stickers Shop</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #fff5fb 0%, #ffe8f1 100%);
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header {
+        background: linear-gradient(135deg, #ff69b4 0%, #ff1493 100%);
+        color: white;
+        padding: 40px 20px;
+        text-align: center;
+        box-shadow: 0 4px 15px rgba(255, 105, 180, 0.3);
+    }
+
+    header h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    }
+
+    header p {
+        font-size: 1.1em;
+        opacity: 0.95;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px 20px;
+    }
+
+    .section-title {
+        font-size: 2em;
+        margin: 40px 0 30px;
+        color: #ff1493;
+        text-align: center;
+    }
+
+    .packs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-bottom: 40px;
+    }
+
+    .pack {
+        background: white;
+        border-radius: 15px;
+        padding: 20px;
+        box-shadow: 0 5px 20px rgba(255, 105, 180, 0.15);
+        transition: transform 0.3s, box-shadow 0.3s;
+        overflow: hidden;
+    }
+
+    .pack:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(255, 105, 180, 0.25);
+    }
+
+    .pack-badge {
+        display: inline-block;
+        background: #ff1493;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-size: 0.85em;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    .pack-badge.free {
+        background: #7cc576;
+    }
+
+    .pack img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 15px;
+        background: #f0f0f0;
+    }
+
+    .pack h3 {
+        font-size: 1.3em;
+        color: #ff1493;
+        margin-bottom: 8px;
+    }
+
+    .pack-description {
+        color: #666;
+        font-size: 0.95em;
+        margin-bottom: 15px;
+    }
+
+    .pack-price {
+        font-size: 1.8em;
+        color: #ff1493;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+
+    .btn {
+        display: inline-block;
+        padding: 12px 30px;
+        background: #ff69b4;
+        color: white;
+        text-decoration: none;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+        font-size: 1em;
+        font-weight: bold;
+        transition: all 0.3s;
+        box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+    }
+
+    .btn:hover {
+        background: #ff1493;
+        transform: scale(1.05);
+        box-shadow: 0 6px 15px rgba(255, 105, 180, 0.4);
+    }
+
+    .btn.free {
+        background: #7cc576;
+        box-shadow: 0 4px 10px rgba(124, 197, 118, 0.3);
+    }
+
+    .btn.free:hover {
+        background: #6db366;
+        box-shadow: 0 6px 15px rgba(124, 197, 118, 0.4);
+    }
+
+    .info-section {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        margin: 40px 0;
+        box-shadow: 0 5px 20px rgba(255, 105, 180, 0.1);
+    }
+
+    .info-section h2 {
+        color: #ff1493;
+        margin-bottom: 15px;
+        font-size: 1.5em;
+    }
+
+    .info-section ul {
+        list-style: none;
+        padding-left: 0;
+    }
+
+    .info-section li {
+        padding: 8px 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .info-section li:before {
+        content: "✓ ";
+        color: #7cc576;
+        font-weight: bold;
+        margin-right: 10px;
+    }
+
+    .info-section li:last-child {
+        border-bottom: none;
+    }
+
+    .faq {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        margin: 40px 0;
+        box-shadow: 0 5px 20px rgba(255, 105, 180, 0.1);
+    }
+
+    .faq h2 {
+        color: #ff1493;
+        margin-bottom: 20px;
+        font-size: 1.5em;
+    }
+
+    .faq-item {
+        margin-bottom: 20px;
+        border-left: 4px solid #ff69b4;
+        padding-left: 15px;
+    }
+
+    .faq-item h4 {
+        color: #ff1493;
+        margin-bottom: 8px;
+        cursor: pointer;
+    }
+
+    .faq-item p {
+        color: #666;
+        font-size: 0.95em;
+    }
+
+    footer {
+        margin-top: 50px;
+        padding: 30px 20px;
+        background: #f5f5f5;
+        text-align: center;
+        color: #666;
+        border-top: 2px solid #ff69b4;
+    }
+
+    footer p {
+        margin: 5px 0;
+    }
+
+    .footer-links {
+        margin-top: 15px;
+    }
+
+    .footer-links a {
+        color: #ff1493;
+        text-decoration: none;
+        margin: 0 15px;
+        font-size: 0.9em;
+    }
+
+    .footer-links a:hover {
+        text-decoration: underline;
+    }
+
+    .trust-badges {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin: 30px 0;
+        flex-wrap: wrap;
+    }
+
+    .badge {
+        text-align: center;
+        font-size: 0.9em;
+        color: #666;
+    }
+
+    .badge-icon {
+        font-size: 2em;
+        margin-bottom: 8px;
+    }
+
+    @media (max-width: 768px) {
+        header h1 {
+            font-size: 1.8em;
+        }
+
+        .packs-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .section-title {
+            font-size: 1.5em;
+        }
+    }
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Cute Printable Stickers Shop 🌸</h1>
+    <p>Beautiful, affordable stickers for journaling, planning & decoration</p>
+</header>
+
+<div class="container">
+
+    <!-- Trust Badges -->
+    <div class="trust-badges">
+        <div class="badge">
+            <div class="badge-icon">✨</div>
+            <div>100% Digital</div>
+        </div>
+        <div class="badge">
+            <div class="badge-icon">⚡</div>
+            <div>Instant Download</div>
+        </div>
+        <div class="badge">
+            <div class="badge-icon">🔒</div>
+            <div>Secure Payment</div>
+        </div>
+        <div class="badge">
+            <div class="badge-icon">💯</div>
+            <div>High Quality</div>
+        </div>
+    </div>
+
+    <!-- Free Sticker Packs -->
+    <h2 class="section-title">💖 Free Sample Pack</h2>
+    <div class="packs-grid">
+        <div class="pack">
+            <span class="pack-badge free">FREE</span>
+            <img src="https://i.imgur.com/4M7IWwP.png" alt="Free sticker pack 1">
+            <h3>Floral Collection</h3>
+            <p class="pack-description">5 beautiful floral stickers to get you started</p>
+            <a class="btn free" href="https://i.imgur.com/4M7IWwP.png" download>⬇️ Download Free</a>
+        </div>
+
+        <div class="pack">
+            <span class="pack-badge free">FREE</span>
+            <img src="https://i.imgur.com/8Km9tLL.png" alt="Free sticker pack 2">
+            <h3>Cute Animals</h3>
+            <p class="pack-description">4 adorable animal stickers</p>
+            <a class="btn free" href="https://i.imgur.com/8Km9tLL.png" download>⬇️ Download Free</a>
+        </div>
+    </div>
+
+    <!-- Information Section -->
+    <div class="info-section">
+        <h2>What You Get With Free Samples</h2>
+        <ul>
+            <li>High-resolution PNG files (300 DPI)</li>
+            <li>Ready to print on standard or sticker paper</li>
+            <li>Personal use license</li>
+            <li>No credit card required</li>
+        </ul>
+    </div>
+
+    <!-- Premium Sticker Packs -->
+    <h2 class="section-title">⭐ Premium Collections</h2>
+    <div class="packs-grid">
+        <div class="pack">
+            <span class="pack-badge">PREMIUM</span>
+            <img src="https://i.imgur.com/4M7IWwP.png" alt="Premium sticker pack 1">
+            <h3>Garden Dreams</h3>
+            <p class="pack-description">20 premium botanical & floral designs. Perfect for decorating journals and planners.</p>
+            <div class="pack-price">₹199</div>
+            <p class="pack-description" style="font-size: 0.85em; color: #999;">One-time payment • Instant delivery</p>
+            <button class="btn" onclick="handlePremiumPurchase('Garden Dreams', 199)">Buy Now – ₹199</button>
+        </div>
+
+        <div class="pack">
+            <span class="pack-badge">PREMIUM</span>
+            <img src="https://i.imgur.com/8Km9tLL.png" alt="Premium sticker pack 2">
+            <h3>Cute Characters</h3>
+            <p class="pack-description">25 adorable cartoon characters & emojis for all your creative projects.</p>
+            <div class="pack-price">₹249</div>
+            <p class="pack-description" style="font-size: 0.85em; color: #999;">One-time payment • Instant delivery</p>
+            <button class="btn" onclick="handlePremiumPurchase('Cute Characters', 249)">Buy Now – ₹249</button>
+        </div>
+
+        <div class="pack">
+            <span class="pack-badge">MEGA BUNDLE</span>
+            <img src="https://i.imgur.com/4M7IWwP.png" alt="Premium mega bundle">
+            <h3>All Collections Bundle</h3>
+            <p class="pack-description">100+ premium stickers from all our collections. Best value!</p>
+            <div class="pack-price">₹499</div>
+            <p class="pack-description" style="font-size: 0.85em; color: #999;">One-time payment • Instant delivery</p>
+            <button class="btn" onclick="handlePremiumPurchase('All Collections Bundle', 499)">Buy Now – ₹499</button>
+        </div>
+    </div>
+
+    <!-- How It Works -->
+    <div class="info-section">
+        <h2>✅ How It Works</h2>
+        <ul>
+            <li>Choose your sticker pack</li>
+            <li>Complete secure payment (via Razorpay)</li>
+            <li>Instant download link sent to your email</li>
+            <li>Print on sticker paper or regular paper</li>
+            <li>Cut and enjoy your beautiful stickers!</li>
+        </ul>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="faq">
+        <h2>❓ Frequently Asked Questions</h2>
+        
+        <div class="faq-item">
+            <h4>What file format do I receive?</h4>
+            <p>You receive high-resolution PNG files (300 DPI) that are perfect for printing. You can also use them in digital formats for scrapbooking apps.</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>Can I print these stickers?</h4>
+            <p>Yes! Print on premium sticker paper for best results, or use regular photo paper and self-adhesive labels. Instructions included with download.</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>Is this a one-time payment?</h4>
+            <p>Yes, absolutely. Pay once and download your stickers forever. No subscriptions or hidden fees.</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>Can I use these commercially?</h4>
+            <p>Free packs are for personal use only. Contact us for commercial licensing options.</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>What if the download doesn't work?</h4>
+            <p>We'll send a download link to your email. If you have any issues, contact us at support@cutestickershop.com and we'll help within 24 hours.</p>
+        </div>
+
+        <div class="faq-item">
+            <h4>Do you offer refunds?</h4>
+            <p>If you're unsatisfied for any reason, contact us within 7 days of purchase for a full refund. No questions asked.</p>
+        </div>
+    </div>
+
+    <!-- Contact/Support Info -->
+    <div class="info-section" style="background: linear-gradient(135deg, #fff5fb 0%, #ffe8f1 100%); border: 2px solid #ff69b4;">
+        <h2>📞 Need Help?</h2>
+        <p style="margin-bottom: 15px;">Have questions about our stickers? We're here to help!</p>
+        <p><strong>Email:</strong> support@cutestickershop.com</p>
+        <p><strong>Response Time:</strong> Within 24 hours</p>
+        <p style="margin-top: 15px; font-size: 0.9em; color: #999;">We guarantee your satisfaction with every purchase.</p>
+    </div>
+
+</div>
+
+<footer>
+    <p><strong>© 2026 Cute Printable Stickers Shop</strong></p>
+    <p>Beautiful stickers for creative minds 💕</p>
+    
+    <div class="footer-links">
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Service</a>
+        <a href="#refund">Refund Policy</a>
+        <a href="mailto:support@cutestickershop.com">Contact Us</a>
+    </div>
+    
+    <p style="margin-top: 15px; font-size: 0.85em;">
+        ⚠️ This is a demo site. Replace payment links with real Razorpay integration.
+    </p>
+</footer>
+
+<script>
+    function handlePremiumPurchase(packName, price) {
+        alert(`Purchase Flow for "${packName}" - ₹${price}\n\nThis should redirect to Razorpay payment integration.\n\nImplement Razorpay API for real transactions.`);
+        
+        // TODO: Implement real Razorpay integration here
+        // Example structure:
+        // var options = {
+        //     key: "YOUR_RAZORPAY_KEY_ID",
+        //     amount: price * 100,
+        //     currency: "INR",
+        //     name: packName,
+        //     description: "Printable Sticker Pack",
+        //     handler: function(response) {
+        //         // Handle successful payment
+        //     }
+        // };
+        // var rzp1 = new Razorpay(options);
+        // rzp1.open();
+    }
+</script>
+
+</body>
+</html>
